@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v1",
+  "name": "celestial-sun-activity",
+  "domain": "cosmos",
+  "fiction": false,
+  "quality_profile": "production16",
+  "entry_source": "source/celestial-sun-activity.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml"
+}

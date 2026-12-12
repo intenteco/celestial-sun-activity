@@ -1,0 +1,19 @@
+@prefix cosmos: <https://ecopunk.org/ontology/cosmos#> .
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/cosmos/celestial-sun-activity>
+    a cosmos:NaturalCosmicBody ;
+    cosmos:iauDesignation "Sun Active Region & Coronal Prominence Complex" ;
+    ecopunk:domesticationStatus "natural_cosmic_phenomenon" ;
+    cosmos:referenceRadiusM "695700000.0"^^xsd:double ;
+    cosmos:siderealSpinPeriodS "2192832.0"^^xsd:double ;
+    cosmos:axialObliquityDeg "7.25"^^xsd:double .
+
+{
+    <https://ecopunk.org/entity/cosmos/celestial-sun-activity> cosmos:solarWindDynamicPressureNpa ?pdyn .
+} => {
+    <https://ecopunk.org/entity/cosmos/celestial-sun-activity> cosmos:drivesMagnetopauseCompressionMorph <https://ecopunk.org/entity/cosmos/celestial-sun-activity#morph_dynamic_compression> .
+} .

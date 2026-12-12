@@ -1,0 +1,195 @@
+// Celestial Sun Activity Overlay (Cycle 25 Prominences & Flare) — Natural Cosmic Twin (eco-intent/celestial-sun-activity)
+requires [capability("capability.invoke")];
+
+let m_photosphere = capability.invoke("hypermedia.manifold.revolve", {points:[[0.0020,-1.0000],[0.0491,-0.9988],[0.0980,-0.9952],[0.1467,-0.9892],[0.1951,-0.9808],[0.2430,-0.9700],[0.2903,-0.9569],[0.3369,-0.9415],[0.3827,-0.9239],[0.4276,-0.9040],[0.4714,-0.8819],[0.5141,-0.8577],[0.5556,-0.8315],[0.5957,-0.8032],[0.6344,-0.7730],[0.6716,-0.7410],[0.7071,-0.7071],[0.7410,-0.6716],[0.7730,-0.6344],[0.8032,-0.5957],[0.8315,-0.5556],[0.8577,-0.5141],[0.8819,-0.4714],[0.9040,-0.4276],[0.9239,-0.3827],[0.9415,-0.3369],[0.9569,-0.2903],[0.9700,-0.2430],[0.9808,-0.1951],[0.9892,-0.1467],[0.9952,-0.0980],[0.9988,-0.0491],[1.0000,0.0000],[0.9988,0.0491],[0.9952,0.0980],[0.9892,0.1467],[0.9808,0.1951],[0.9700,0.2430],[0.9569,0.2903],[0.9415,0.3369],[0.9239,0.3827],[0.9040,0.4276],[0.8819,0.4714],[0.8577,0.5141],[0.8315,0.5556],[0.8032,0.5957],[0.7730,0.6344],[0.7410,0.6716],[0.7071,0.7071],[0.6716,0.7410],[0.6344,0.7730],[0.5957,0.8032],[0.5556,0.8315],[0.5141,0.8577],[0.4714,0.8819],[0.4276,0.9040],[0.3827,0.9239],[0.3369,0.9415],[0.2903,0.9569],[0.2430,0.9700],[0.1951,0.9808],[0.1467,0.9892],[0.0980,0.9952],[0.0491,0.9988],[0.0020,1.0000]],segments:96,interpolation:"linear",caps:true});
+let m_corona = capability.invoke("hypermedia.manifold.revolve", {points:[[0.0020,-1.0800],[0.1059,-1.0748],[0.2107,-1.0592],[0.3135,-1.0335],[0.4133,-0.9978],[0.5091,-0.9525],[0.6000,-0.8980],[0.6851,-0.8349],[0.7637,-0.7637],[0.8349,-0.6851],[0.8980,-0.6000],[0.9525,-0.5091],[0.9978,-0.4133],[1.0335,-0.3135],[1.0592,-0.2107],[1.0748,-0.1059],[1.0800,0.0000],[1.0748,0.1059],[1.0592,0.2107],[1.0335,0.3135],[0.9978,0.4133],[0.9525,0.5091],[0.8980,0.6000],[0.8349,0.6851],[0.7637,0.7637],[0.6851,0.8349],[0.6000,0.8980],[0.5091,0.9525],[0.4133,0.9978],[0.3135,1.0335],[0.2107,1.0592],[0.1059,1.0748],[0.0020,1.0800]],segments:48,interpolation:"linear",caps:true});
+let m_outer = capability.invoke("hypermedia.manifold.revolve", {points:[[0.0020,-1.2932],[0.1681,-1.2766],[0.3292,-1.2284],[0.4776,-1.1530],[0.6100,-1.0566],[0.7256,-0.9457],[0.8261,-0.8261],[0.9142,-0.7015],[0.9932,-0.5734],[1.0647,-0.4410],[1.1284,-0.3024],[1.1818,-0.1556],[1.2200,0.0000],[1.2373,0.1629],[1.2284,0.3292],[1.1896,0.4928],[1.1199,0.6466],[1.0215,0.7839],[0.8993,0.8993],[0.7597,0.9901],[0.6100,1.0566],[0.4562,1.1013],[0.3024,1.1284],[0.1504,1.1425],[0.0020,1.1468]],segments:36,interpolation:"linear",caps:true});
+let m_p1 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.8585,0.5299,0.1574],[0.8533,0.5350,0.1651],[0.8405,0.5371,0.1682],[0.8278,0.5350,0.1651],[0.8225,0.5299,0.1574],[0.8278,0.5248,0.1498],[0.8405,0.5227,0.1466],[0.8533,0.5248,0.1498]],[[0.9323,0.5807,0.2058],[0.9258,0.5869,0.2152],[0.9102,0.5895,0.2191],[0.8946,0.5869,0.2152],[0.8881,0.5807,0.2058],[0.8946,0.5744,0.1964],[0.9102,0.5718,0.1925],[0.9258,0.5744,0.1964]],[[0.9963,0.6253,0.2511],[0.9888,0.6326,0.2620],[0.9706,0.6356,0.2665],[0.9524,0.6326,0.2620],[0.9449,0.6253,0.2511],[0.9524,0.6180,0.2402],[0.9706,0.6150,0.2357],[0.9888,0.6180,0.2402]],[[1.0418,0.6584,0.2907],[1.0335,0.6664,0.3028],[1.0134,0.6698,0.3078],[0.9934,0.6664,0.3028],[0.9851,0.6584,0.2907],[0.9934,0.6504,0.2787],[1.0134,0.6471,0.2737],[1.0335,0.6504,0.2787]],[[1.0625,0.6760,0.3227],[1.0538,0.6845,0.3354],[1.0327,0.6880,0.3406],[1.0116,0.6845,0.3354],[1.0029,0.6760,0.3227],[1.0116,0.6676,0.3100],[1.0327,0.6641,0.3048],[1.0538,0.6676,0.3100]],[[1.0550,0.6760,0.3459],[1.0462,0.6845,0.3586],[1.0252,0.6880,0.3638],[1.0041,0.6845,0.3586],[0.9953,0.6760,0.3459],[1.0041,0.6676,0.3333],[1.0252,0.6641,0.3281],[1.0462,0.6676,0.3333]],[[1.0192,0.6584,0.3605],[1.0109,0.6664,0.3725],[0.9908,0.6698,0.3775],[0.9707,0.6664,0.3725],[0.9624,0.6584,0.3605],[0.9707,0.6504,0.3484],[0.9908,0.6471,0.3434],[1.0109,0.6504,0.3484]],[[0.9585,0.6253,0.3673],[0.9510,0.6326,0.3783],[0.9328,0.6356,0.3828],[0.9146,0.6326,0.3783],[0.9071,0.6253,0.3673],[0.9146,0.6180,0.3564],[0.9328,0.6150,0.3519],[0.9510,0.6180,0.3564]],[[0.8794,0.5807,0.3685],[0.8730,0.5869,0.3779],[0.8573,0.5895,0.3818],[0.8417,0.5869,0.3779],[0.8352,0.5807,0.3685],[0.8417,0.5744,0.3591],[0.8573,0.5718,0.3553],[0.8730,0.5744,0.3591]],[[0.7905,0.5299,0.3667],[0.7853,0.5350,0.3743],[0.7725,0.5371,0.3775],[0.7598,0.5350,0.3743],[0.7545,0.5299,0.3667],[0.7598,0.5248,0.3590],[0.7725,0.5227,0.3559],[0.7853,0.5248,0.3590]]],interpolation:"cubic",samples:3,caps:true});
+let m_p2 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.4570,-0.3090,-0.8536],[0.4517,-0.3039,-0.8460],[0.4390,-0.3018,-0.8428],[0.4263,-0.3039,-0.8460],[0.4210,-0.3090,-0.8536],[0.4263,-0.3141,-0.8613],[0.4390,-0.3162,-0.8644],[0.4517,-0.3141,-0.8613]],[[0.5482,-0.3450,-0.9276],[0.5417,-0.3387,-0.9183],[0.5261,-0.3361,-0.9144],[0.5105,-0.3387,-0.9183],[0.5040,-0.3450,-0.9276],[0.5105,-0.3512,-0.9370],[0.5261,-0.3538,-0.9409],[0.5417,-0.3512,-0.9370]],[[0.6313,-0.3766,-0.9907],[0.6237,-0.3693,-0.9798],[0.6056,-0.3663,-0.9753],[0.5874,-0.3693,-0.9798],[0.5798,-0.3766,-0.9907],[0.5874,-0.3838,-1.0017],[0.6056,-0.3868,-1.0062],[0.6237,-0.3838,-1.0017]],[[0.6990,-0.4000,-1.0333],[0.6907,-0.3920,-1.0213],[0.6706,-0.3886,-1.0163],[0.6506,-0.3920,-1.0213],[0.6422,-0.4000,-1.0333],[0.6506,-0.4080,-1.0454],[0.6706,-0.4114,-1.0503],[0.6907,-0.4080,-1.0454]],[[0.7461,-0.4125,-1.0482],[0.7374,-0.4041,-1.0356],[0.7163,-0.4006,-1.0303],[0.6952,-0.4041,-1.0356],[0.6865,-0.4125,-1.0482],[0.6952,-0.4209,-1.0609],[0.7163,-0.4244,-1.0661],[0.7374,-0.4209,-1.0609]],[[0.7698,-0.4125,-1.0316],[0.7611,-0.4041,-1.0190],[0.7400,-0.4006,-1.0137],[0.7189,-0.4041,-1.0190],[0.7102,-0.4125,-1.0316],[0.7189,-0.4209,-1.0443],[0.7400,-0.4244,-1.0495],[0.7611,-0.4209,-1.0443]],[[0.7700,-0.4000,-0.9836],[0.7617,-0.3920,-0.9716],[0.7416,-0.3886,-0.9666],[0.7215,-0.3920,-0.9716],[0.7132,-0.4000,-0.9836],[0.7215,-0.4080,-0.9956],[0.7416,-0.4114,-1.0006],[0.7617,-0.4080,-0.9956]],[[0.7496,-0.3766,-0.9079],[0.7421,-0.3693,-0.8970],[0.7239,-0.3663,-0.8925],[0.7057,-0.3693,-0.8970],[0.6982,-0.3766,-0.9079],[0.7057,-0.3838,-0.9188],[0.7239,-0.3868,-0.9233],[0.7421,-0.3838,-0.9188]],[[0.7139,-0.3450,-0.8117],[0.7074,-0.3387,-0.8023],[0.6918,-0.3361,-0.7984],[0.6761,-0.3387,-0.8023],[0.6697,-0.3450,-0.8117],[0.6761,-0.3512,-0.8210],[0.6918,-0.3538,-0.8249],[0.7074,-0.3512,-0.8210]],[[0.6700,-0.3090,-0.7045],[0.6647,-0.3039,-0.6969],[0.6520,-0.3018,-0.6937],[0.6393,-0.3039,-0.6969],[0.6340,-0.3090,-0.7045],[0.6393,-0.3141,-0.7121],[0.6520,-0.3162,-0.7153],[0.6647,-0.3141,-0.7121]]],interpolation:"cubic",samples:3,caps:true});
+let m_p3 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.5207,0.1392,0.8358],[-0.5260,0.1443,0.8434],[-0.5387,0.1464,0.8466],[-0.5515,0.1443,0.8434],[-0.5567,0.1392,0.8358],[-0.5515,0.1341,0.8281],[-0.5387,0.1320,0.8250],[-0.5260,0.1341,0.8281]],[[-0.5783,0.1496,0.8822],[-0.5848,0.1559,0.8915],[-0.6004,0.1585,0.8954],[-0.6160,0.1559,0.8915],[-0.6225,0.1496,0.8822],[-0.6160,0.1434,0.8728],[-0.6004,0.1408,0.8689],[-0.5848,0.1434,0.8728]],[[-0.6308,0.1589,0.9215],[-0.6383,0.1661,0.9324],[-0.6565,0.1691,0.9369],[-0.6747,0.1661,0.9324],[-0.6822,0.1589,0.9215],[-0.6747,0.1516,0.9106],[-0.6565,0.1486,0.9060],[-0.6383,0.1516,0.9106]],[[-0.6738,0.1657,0.9475],[-0.6821,0.1737,0.9595],[-0.7022,0.1770,0.9645],[-0.7223,0.1737,0.9595],[-0.7306,0.1657,0.9475],[-0.7223,0.1577,0.9354],[-0.7022,0.1543,0.9305],[-0.6821,0.1577,0.9354]],[[-0.7041,0.1693,0.9556],[-0.7128,0.1778,0.9682],[-0.7339,0.1813,0.9735],[-0.7550,0.1778,0.9682],[-0.7637,0.1693,0.9556],[-0.7550,0.1609,0.9429],[-0.7339,0.1574,0.9377],[-0.7128,0.1609,0.9429]],[[-0.7198,0.1693,0.9433],[-0.7286,0.1778,0.9559],[-0.7496,0.1813,0.9611],[-0.7707,0.1778,0.9559],[-0.7795,0.1693,0.9433],[-0.7707,0.1609,0.9306],[-0.7496,0.1574,0.9254],[-0.7286,0.1609,0.9306]],[[-0.7211,0.1657,0.9105],[-0.7294,0.1737,0.9226],[-0.7495,0.1770,0.9276],[-0.7695,0.1737,0.9226],[-0.7779,0.1657,0.9105],[-0.7695,0.1577,0.8985],[-0.7495,0.1543,0.8935],[-0.7294,0.1577,0.8985]],[[-0.7096,0.1589,0.8599],[-0.7171,0.1661,0.8708],[-0.7353,0.1691,0.8753],[-0.7535,0.1661,0.8708],[-0.7610,0.1589,0.8599],[-0.7535,0.1516,0.8490],[-0.7353,0.1486,0.8445],[-0.7171,0.1516,0.8490]],[[-0.6886,0.1496,0.7960],[-0.6951,0.1559,0.8053],[-0.7107,0.1585,0.8092],[-0.7263,0.1559,0.8053],[-0.7328,0.1496,0.7960],[-0.7263,0.1434,0.7866],[-0.7107,0.1408,0.7827],[-0.6951,0.1434,0.7866]],[[-0.6626,0.1392,0.7249],[-0.6679,0.1443,0.7326],[-0.6806,0.1464,0.7357],[-0.6933,0.1443,0.7326],[-0.6986,0.1392,0.7249],[-0.6933,0.1341,0.7173],[-0.6806,0.1320,0.7141],[-0.6679,0.1341,0.7173]]],interpolation:"cubic",samples:3,caps:true});
+let m_p4 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.6756,0.6691,-0.2850],[-0.6809,0.6742,-0.2773],[-0.6936,0.6763,-0.2742],[-0.7063,0.6742,-0.2773],[-0.7116,0.6691,-0.2850],[-0.7063,0.6640,-0.2926],[-0.6936,0.6619,-0.2958],[-0.6809,0.6640,-0.2926]],[[-0.7264,0.7378,-0.3423],[-0.7329,0.7440,-0.3330],[-0.7485,0.7466,-0.3291],[-0.7641,0.7440,-0.3330],[-0.7706,0.7378,-0.3423],[-0.7641,0.7315,-0.3517],[-0.7485,0.7289,-0.3556],[-0.7329,0.7315,-0.3517]],[[-0.7698,0.7982,-0.3951],[-0.7773,0.8054,-0.3842],[-0.7955,0.8084,-0.3797],[-0.8136,0.8054,-0.3842],[-0.8212,0.7982,-0.3951],[-0.8136,0.7909,-0.4060],[-0.7955,0.7879,-0.4105],[-0.7773,0.7909,-0.4060]],[[-0.7991,0.8430,-0.4392],[-0.8074,0.8510,-0.4272],[-0.8275,0.8543,-0.4222],[-0.8475,0.8510,-0.4272],[-0.8558,0.8430,-0.4392],[-0.8475,0.8349,-0.4513],[-0.8275,0.8316,-0.4563],[-0.8074,0.8349,-0.4513]],[[-0.8095,0.8668,-0.4717],[-0.8182,0.8753,-0.4591],[-0.8393,0.8787,-0.4538],[-0.8604,0.8753,-0.4591],[-0.8691,0.8668,-0.4717],[-0.8604,0.8584,-0.4844],[-0.8393,0.8549,-0.4896],[-0.8182,0.8584,-0.4844]],[[-0.7984,0.8668,-0.4910],[-0.8071,0.8753,-0.4783],[-0.8282,0.8787,-0.4731],[-0.8493,0.8753,-0.4783],[-0.8580,0.8668,-0.4910],[-0.8493,0.8584,-0.5036],[-0.8282,0.8549,-0.5089],[-0.8071,0.8584,-0.5036]],[[-0.7657,0.8430,-0.4970],[-0.7740,0.8510,-0.4849],[-0.7941,0.8543,-0.4799],[-0.8142,0.8510,-0.4849],[-0.8225,0.8430,-0.4970],[-0.8142,0.8349,-0.5090],[-0.7941,0.8316,-0.5140],[-0.7740,0.8349,-0.5090]],[[-0.7142,0.7982,-0.4913],[-0.7217,0.8054,-0.4804],[-0.7399,0.8084,-0.4759],[-0.7581,0.8054,-0.4804],[-0.7656,0.7982,-0.4913],[-0.7581,0.7909,-0.5022],[-0.7399,0.7879,-0.5068],[-0.7217,0.7909,-0.5022]],[[-0.6486,0.7378,-0.4771],[-0.6551,0.7440,-0.4677],[-0.6707,0.7466,-0.4638],[-0.6864,0.7440,-0.4677],[-0.6928,0.7378,-0.4771],[-0.6864,0.7315,-0.4864],[-0.6707,0.7289,-0.4903],[-0.6551,0.7315,-0.4864]],[[-0.5756,0.6691,-0.4582],[-0.5809,0.6742,-0.4505],[-0.5936,0.6763,-0.4474],[-0.6063,0.6742,-0.4505],[-0.6116,0.6691,-0.4582],[-0.6063,0.6640,-0.4658],[-0.5936,0.6619,-0.4690],[-0.5809,0.6640,-0.4658]]],interpolation:"cubic",samples:3,caps:true});
+let m_flare = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.8043,0.2079,0.6837],[0.7938,0.2402,0.6457],[0.7663,0.2602,0.5842],[0.7323,0.2602,0.5842],[0.7048,0.2402,0.6457],[0.6943,0.2079,0.6837],[0.7048,0.1756,0.6457],[0.7323,0.1556,0.5842],[0.7663,0.1556,0.5842],[0.7938,0.1756,0.6457]],[[0.8567,0.2242,0.7267],[0.8475,0.2528,0.6931],[0.8232,0.2704,0.6389],[0.7932,0.2704,0.6389],[0.7689,0.2528,0.6931],[0.7596,0.2242,0.7267],[0.7689,0.1957,0.6931],[0.7932,0.1781,0.6389],[0.8232,0.1781,0.6389],[0.8475,0.1957,0.6931]],[[0.9092,0.2406,0.7697],[0.9011,0.2653,0.7406],[0.8801,0.2806,0.6935],[0.8540,0.2806,0.6935],[0.8330,0.2653,0.7406],[0.8249,0.2406,0.7697],[0.8330,0.2158,0.7406],[0.8540,0.2005,0.6935],[0.8801,0.2005,0.6935],[0.9011,0.2158,0.7406]],[[0.9616,0.2569,0.8126],[0.9548,0.2779,0.7880],[0.9369,0.2908,0.7481],[0.9149,0.2908,0.7481],[0.8971,0.2779,0.7880],[0.8903,0.2569,0.8126],[0.8971,0.2360,0.7880],[0.9149,0.2230,0.7481],[0.9369,0.2230,0.7481],[0.9548,0.2360,0.7880]],[[1.0140,0.2733,0.8556],[1.0084,0.2904,0.8354],[0.9938,0.3011,0.8027],[0.9758,0.3011,0.8027],[0.9612,0.2904,0.8354],[0.9556,0.2733,0.8556],[0.9612,0.2561,0.8354],[0.9758,0.2455,0.8027],[0.9938,0.2455,0.8027],[1.0084,0.2561,0.8354]],[[1.0665,0.2896,0.8985],[1.0621,0.3030,0.8828],[1.0507,0.3113,0.8573],[1.0366,0.3113,0.8573],[1.0252,0.3030,0.8828],[1.0209,0.2896,0.8985],[1.0252,0.2762,0.8828],[1.0366,0.2679,0.8573],[1.0507,0.2679,0.8573],[1.0621,0.2762,0.8828]],[[1.1189,0.3059,0.9415],[1.1158,0.3155,0.9302],[1.1076,0.3215,0.9119],[1.0975,0.3215,0.9119],[1.0893,0.3155,0.9302],[1.0862,0.3059,0.9415],[1.0893,0.2963,0.9302],[1.0975,0.2904,0.9119],[1.1076,0.2904,0.9119],[1.1158,0.2963,0.9302]],[[1.1713,0.3223,0.9844],[1.1694,0.3281,0.9776],[1.1645,0.3317,0.9665],[1.1584,0.3317,0.9665],[1.1534,0.3281,0.9776],[1.1515,0.3223,0.9844],[1.1534,0.3164,0.9776],[1.1584,0.3128,0.9665],[1.1645,0.3128,0.9665],[1.1694,0.3164,0.9776]]],interpolation:"cubic",samples:3,caps:true});
+
+let assembly = capability.invoke("hypermedia.manifold.sweep_assembly_profile", {
+    title: "Celestial Sun Activity Overlay (Cycle 25 Prominences & Flare)",
+    parts: [{key:"photosphere",mesh:m_photosphere,semantic_id:"cosmos:Photosphere#photosphere",color:[1.000,0.860,0.380,1.000],roughness:0.16,metallic:0.06,shading:"smooth"},{key:"corona",parent:"photosphere",mesh:m_corona,semantic_id:"cosmos:Corona#corona",color:[1.000,0.520,0.120,0.420],roughness:0.08,metallic:0.0,shading:"smooth"},{key:"outer",parent:"corona",mesh:m_outer,semantic_id:"cosmos:Corona#outer",color:[1.000,0.420,0.100,0.220],roughness:0.06,metallic:0.0,shading:"smooth"},{key:"prom_1",parent:"photosphere",mesh:m_p1,semantic_id:"cosmos:Prominence#prom_1",color:[1.000,0.280,0.080,0.850],roughness:0.12,metallic:0.0,shading:"smooth"},{key:"prom_2",parent:"photosphere",mesh:m_p2,semantic_id:"cosmos:Prominence#prom_2",color:[1.000,0.280,0.080,0.850],roughness:0.12,metallic:0.0,shading:"smooth"},{key:"prom_3",parent:"photosphere",mesh:m_p3,semantic_id:"cosmos:Prominence#prom_3",color:[1.000,0.280,0.080,0.850],roughness:0.12,metallic:0.0,shading:"smooth"},{key:"prom_4",parent:"photosphere",mesh:m_p4,semantic_id:"cosmos:Prominence#prom_4",color:[1.000,0.280,0.080,0.850],roughness:0.12,metallic:0.0,shading:"smooth"},{key:"flare",parent:"photosphere",mesh:m_flare,semantic_id:"cosmos:SolarFlare#flare",color:[1.000,0.920,0.550,0.900],roughness:0.08,metallic:0.0,shading:"smooth"}]
+});
+
+let surface_maps = capability.invoke("hypermedia.surface.synthesize_maps", {
+    side: 512, seed: 399, tint: [1.0, 0.72, 0.24], contrast: 0.24, relief: 0.004,
+    bands: [10, 3], band_strength: 0.24, roughness: 0.12, metallic: 0.04
+});
+let surface_pbr_set = capability.invoke("hypermedia.surface.pack_pbr_set", {
+    colour: surface_maps.colour, normal: surface_maps.normal, orm: surface_maps.orm
+});
+let active_albedo_rgba = surface_maps.colour;
+let active_colour_png = surface_pbr_set.colour;
+
+let frame_mesh = capability.invoke("hypermedia.manifold.simplify", {
+    mesh: assembly.mesh, mode: "decimate", target_triangles: 3200, max_error: 0.015
+});
+let unwrapped = capability.invoke("hypermedia.surface.unwrap_slim", {
+    mesh: frame_mesh, iterations: 4
+});
+let mikkt = capability.invoke("hypermedia.surface.compute_mikktspace", {
+    mesh: frame_mesh, uvs: unwrapped.uvs
+});
+let bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
+    closure: "principled_v2", base_color: [1.0, 0.72, 0.24],
+    roughness: 0.12, metallic: 0.04, ior: 1.5, coat_weight: 0.0, thin_film_nm: 0.0
+});
+
+let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
+    mesh: frame_mesh,
+    source_10d: unwrapped.container_10d,
+    tangents: mikkt.tangents,
+    bsdf_graph: bsdf.bsdf_json,
+    colour_map: active_colour_png,
+    normal_map: surface_pbr_set.normal,
+    orm_map: surface_pbr_set.orm,
+    albedo: active_albedo_rgba,
+    entity_iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity",
+    topology: true,
+    spatial_index: true
+});
+
+
+let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
+    source: pbr_base,
+    joints: [
+        { iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#joint_barycentre", swing_twist_rad: [0.45, 0.45, -3.14, 3.14], solver_regime: 0, bone_length_m: 1.0, segment_mass_kg: 500.0, epistemic_tier: 1, confidence_q8: 250 },
+        { iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#joint_north_pole", parent: 0, swing_twist_rad: [0.35, 0.35, -3.14, 3.14], solver_regime: 1, bone_length_m: 1.0, segment_mass_kg: 250.0, epistemic_tier: 1, confidence_q8: 245 },
+        { iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#joint_south_lobe", parent: 0, swing_twist_rad: [0.35, 0.35, -3.14, 3.14], solver_regime: 1, bone_length_m: 1.0, segment_mass_kg: 250.0, epistemic_tier: 1, confidence_q8: 245 }
+    ]
+});
+
+let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d,
+    rig: skl2.rig,
+    binds: [
+        { iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#joint_barycentre", world_position_m: [0.0, 0.0, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+        { iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#joint_north_pole", world_position_m: [0.85, 0.55, 0.25], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+        { iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#joint_south_lobe", world_position_m: [1.05, 0.28, 0.85], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
+    ],
+    method: "envelope",
+    falloff_m: 2.5,
+    actor_group_iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#joint_barycentre",
+    context_iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity"
+});
+
+let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d,
+    rig: skl2.rig,
+    binds: [
+        { iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#joint_barycentre", world_position_m: [0.0, 0.0, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+        { iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#joint_north_pole", world_position_m: [0.85, 0.55, 0.25], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+        { iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#joint_south_lobe", world_position_m: [1.05, 0.28, 0.85], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
+    ],
+    method: "envelope",
+    falloff_m: 2.5,
+    actor_group_iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#joint_barycentre",
+    context_iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity",
+    morph_targets: [
+        {
+            iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#morph_dynamic_compression",
+            deltas: [
+                { vertex: 0, position_m: [0.02, 0.0, 0.0] },
+                { vertex: 1, position_m: [-0.02, 0.0, 0.0] }
+            ]
+        }
+    ]
+});
+
+let pheno_a = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 4, step_s: 0.02, mass_kg: 950.0, rest_height_m: 2.0, pivot_m: [0.0, 0.0, 0.0],
+    initial_spring_displacement_m: -0.04, initial_spring_velocity_m_s: 0.0
+});
+let pheno_b = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 4, step_s: 0.02, mass_kg: 1050.0, rest_height_m: 2.0, pivot_m: [0.0, 0.0, 0.0],
+    initial_spring_displacement_m: 0.05, initial_spring_velocity_m_s: 0.0
+});
+
+let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
+    source: skl2.container_10d,
+    taxon_iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity",
+    envelope: { length_m: [0.5, 5.0], width_m: [0.5, 5.0], height_m: [0.5, 5.0], mass_kg: [10.0, 5000.0] },
+    frame_mass_kg: 1000.0,
+    phenotypes: [
+        { mesh: base_skin.mesh, mass_kg: 1000.0 },
+        { mesh: pheno_a.mesh, mass_kg: 960.0 },
+        { mesh: pheno_b.mesh, mass_kg: 1040.0 }
+    ],
+    mode_count: 2,
+    affordances: [
+        { action_iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#act_sidereal_spin", anchor_joint_iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#joint_barycentre", capability_iri: "https://ecopunk.org/ontology/cosmos#SiderealRotation", topic_iri: "https://ecopunk.org/topic/cosmic_ephemeris_tick", category: "physical" },
+        { action_iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#act_space_weather_couple", anchor_joint_iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#joint_north_pole", capability_iri: "https://ecopunk.org/ontology/cosmos#SpaceWeatherCoupling", topic_iri: "https://ecopunk.org/topic/space_weather_flux", category: "sensing" }
+    ],
+    developmental_keyframes: [
+        { age_days: 1.0, stage: 0, crown_scale: 0.98, trunk_scale: 0.98, lai_multiplier: 0.90 },
+        { age_days: 365.25, stage: 2, crown_scale: 1.00, trunk_scale: 1.00, lai_multiplier: 1.00 },
+        { age_days: 4017.75, stage: 3, crown_scale: 1.02, trunk_scale: 1.01, lai_multiplier: 1.05 }
+    ]
+});
+
+let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
+    source: base_skin.mesh,
+    geometry_iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#gtop",
+    metric_regime: "Euclidean",
+    graphs: [
+        {
+            graph_iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#ephemeris_overlay",
+            role: "SemanticOverlay",
+            morphology: "DirectedMultigraph",
+            anchors: [
+                { domain: "Vertex", cell_index: 0 },
+                { domain: "Vertex", cell_index: 1 }
+            ],
+            edges: []
+        }
+    ]
+});
+
+let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 512, max_error: 0.04 });
+let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 128, max_error: 0.10 });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: active_albedo_rgba, entity_iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: active_albedo_rgba, entity_iri: "https://ecopunk.org/entity/cosmos/celestial-sun-activity#lod2", topology: true, spatial_index: true });
+
+let field_m64 = capability.invoke("hypermedia.geodesy.compile_m64", {
+    origin_lat_lon: [0.0, 0.0], base_elevation_m: 0.0, grid_side: 16, record_mode: "strata",
+    strokes: [{ op: "raise", x: 8.0, y: 8.0, radius: 6.0, strength: 0.25, falloff: "gaussian" }]
+});
+
+let field_emf = capability.invoke("hypermedia.electromagnetics.compile_emf", {
+    origin: [-2.0, -2.0, -2.0], voxel_size: 1.0, grid_dims: [4, 4, 4], epoch_s: 1732060800.0,
+    sources: [
+        { position: [0.0, 0.0, 0.0], e_amplitude: [28.0, 24.0, 18.0], wavelength_nm: 550.0, phase: 0.0, stokes: [0.45, 0.12, 0.0] },
+        { position: [0.0, 1.0, 0.0], e_amplitude: [14.0, 18.0, 22.0], wavelength_nm: 480.0, phase: 0.35, stokes: [0.28, 0.10, 0.0] }
+    ],
+    dipoles: [
+        { position: [0.0, 0.0, 0.0], dipole_moment: [0.08, 0.88, -0.14], carrier_hz: 7.83, potential_v: 4200.0, label: "cosmic_dipole_field" }
+    ],
+    constitutive: {
+        epsilon_r: 1.0, mu_r: 1.0, conductivity_s_per_m: 0.00012,
+        model: "natural_cosmic_heliosphere_magnetosphere", label: "Celestial Sun Activity Overlay (Cycle 25 Prominences & Flare) EMF field"
+    }
+});
+let spectral_slice = capability.invoke("hypermedia.electromagnetics.render_spectral_slice", { emf: field_emf, axis: "z", slice_index: 2, width: 256, height: 256, exposure: 1.5 });
+let spectral_slice_png = capability.invoke("hypermedia.radiance.encode_rgba_png", { image: spectral_slice });
+
+let mut asset = { files: [
+    { key: "celestial-sun-activity.10d", resource: eont_10d.container_10d },
+    { key: "celestial-sun-activity-pbr.10d", resource: eont_10d.container_10d },
+    { key: "celestial-sun-activity-skinned.10d", resource: skinned.container_10d },
+    { key: "lods/lod0.10d", resource: skinned.container_10d },
+    { key: "lods/lod1.10d", resource: lod1_10d },
+    { key: "lods/lod2.10d", resource: lod2_10d },
+    { key: "celestial-sun-activity-gtop.q42", resource: gtop_res.gtop },
+    { key: "celestial-sun-activity-substrate.m64", resource: field_m64 },
+    { key: "celestial-sun-activity-field.emf", resource: field_emf },
+    { key: "turnaround.png", resource: assembly.turntable_png },
+    { key: "blueprint.svg", resource: assembly.blueprint_svg },
+    { key: "spectral-slice.png", resource: spectral_slice_png },
+    { key: "surface-albedo.png", resource: active_colour_png },
+    { key: "surface-normal.png", resource: surface_pbr_set.normal },
+    { key: "surface-orm.png", resource: surface_pbr_set.orm }
+] };
